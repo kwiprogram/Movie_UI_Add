@@ -1,0 +1,1150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MOVIE</title>
+    <link rel="icon" href="https://img.freepik.com/free-vector/cinema-realistic-poster-with-illuminated-bucket-popcorn-drink-3d-glasses-reel-tickets-blue-background-with-tapes-vector-illustration_1284-77070.jpg">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<style>
+    @keyframes scroll {
+        0% { transform: translateX(0); }
+        100% { transform: translateX(-50%); }
+    }
+</style>
+<body class="relative ">
+    <header class="header w-full lg:px-5  lg:py-5 md:px-5 md:py-5 px-3  py-4 flex justify-between bg-red-100 sticky top-0 z-10">
+    <div class="text flex gap-2 justify-center items-center">
+        <span class="md:text-3xl text-2xl lg:hidden"><i class="fa-solid fa-bars-staggered"></i></span>
+        <h2 class="text-3xl font-bold ">Druibbble</h2>
+    </div>
+    <div class="lg:w-120 lg:bg-gray-200 lg:flex lg:justify-between lg:p-1 lg:rounded-[30px] lg:hover:bg-white lg:hover:outline-1 md:w-120 md:bg-gray-200 md:flex md:justify-between md:p-1 md:rounded-[30px] md:hover:bg-white md:hover:outline-1 hidden">
+        <input type="text" class="px-3 w-80 focus:outline-none" placeholder="What are you looking for?">
+        <div class="flex gap-2 items-center">
+            <div class="inline-block group relative">Short<i class="fa-solid fa-angle-down"></i>
+                
+                <div class="absolute hidden group-hover:block bg-white border mt-2 w-40 shadow rounded flex flex-col">
+                    <a href="#" class="py-2 px-4 hover:bg-gray-100 block">Shorts</a>
+                    <a href="#" class="py-2 px-4 hover:bg-gray-100 block">Designers</a>
+                    <a href="#" class="py-2 px-4 hover:bg-gray-100 block">Services</a>
+                </div>
+            </div>   
+            <button type="button" class="w-10 h-10 p-2 rounded-[50%] bg-pink-500"><i class="fa-solid fa-magnifying-glass text-white"></i></button>
+        </div>
+    </div>
+    <div class="lg:flex lg:justify-between lg:items-center hidden">
+        <ul class="flex gap-8">
+            <li><a href="#">Explore<i class="fa-solid fa-angle-down"></i></a></li>
+            <li><a href="#">Hire Talen<i class="fa-solid fa-angle-down"></i></a></li>
+            <li><a href="#">Get Hired<i class="fa-solid fa-angle-down"></i></a></li>
+            <li><a href="#">Community<i class="fa-solid fa-angle-down"></i></a></li>
+        </ul>
+    </div>
+    <div class="flex gap-2">
+        <button class="lg:block lg:font-bold lg:hover:bg-white px-3 rounded-[30px] lg:hover:text-black hidden">Sign Up</button>
+        <button class="px-3 py-2 bg-black hover:bg-gray-800 text-white rounded-[20px] font-bold">Log in</button>
+    </div>
+    </header>
+    
+    <div class="Search mt-2 w-full px-2 md:hidden lg:hidden">
+        <div class="w-full bg-gray-200 flex justify-between p-1 rounded-[30px] hover:bg-white hover:outline-1">
+            <input type="text" class="px-3 focus:outline-none" placeholder="What are you looking for?">
+            <div class="flex gap-2 items-center">
+                <div class="inline-block group relative">Short<i class="fa-solid fa-angle-down"></i>
+                    <div class="absolute hidden group-hover:block bg-white border mt-2 w-40 shadow rounded flex flex-col ">
+                        <a href="#" class="py-2 px-4 hover:bg-gray-100 block">Shorts</a>
+                        <a href="#" class="py-2 px-4 hover:bg-gray-100 block">Designers</a>
+                        <a href="#" class="py-2 px-4 hover:bg-gray-100 block">Services</a>
+                    </div>
+                </div>   
+                <button type="button" class="w-10 h-10 p-2 rounded-[50%] bg-pink-500"><i class="fa-solid fa-magnifying-glass text-white"></i></button>
+            </div>
+        </div>
+    </div>
+    
+    <div class="movie-title flex flex-col items-center justify-center gap-2 lg:mt-5 mt-3">
+        <h2 class="lg:text-3xl md:text-2xl text-xl font-bold">Movie Website</h2>
+        <p class="lg:text-18 flex flex-col items-center justify-center">
+            <span class="text-center">318 inspirational designs, illustrations, and graphic elements from the world's best designers.</span> 
+            <span>Want more inspiration? Browse our search results...</span>
+        </p>
+    </div>
+    
+    <section class="w-full h-full mt-3">
+        <div class="w-full h-full body-movie w-full h-96 grid lg:grid-cols-4 md:grid-cols-2 grid-cols-1 gap-2 place-items-center">
+            <div class="card border w-[350px] h-[350px] bg-gray-100 rounded-lg p-3">
+                <div class="iamge w-full h-[85%] bg-cover bg-center bg-[url('https://cdn.dribbble.com/userupload/18476597/file/original-e48121cc601a1358422a8dae1177eb90.png?format=webp&resize=640x480&vertical=center')] inline-block group relative">
+                    <div class="absolute bottom-0 hidden group-hover:block w-full h-14 shadow-lg">
+                        <div class="w-full h-full flex justify-between items-center px-5 text-white font-bold">
+                            <span>Online Movie App - Mo...</span>
+                            <div>
+                                <span class="bg-black w-10 h-10 rounded-[50%] p-2"><i class="fa-regular fa-bookmark"></i></span>
+                                <span class="bg-black w-10 h-10 rounded-[50%] p-2"><i class="fa-regular fa-heart"></i></span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="w-full h-[15%]">
+                    <div class=" f-full h-full flex justify-between items-center">
+                        <div class="flex items-center gap-2">
+                            <img class="w-10 h-10 rounded-[50%]" src="https://cdn.dribbble.com/users/1381088/avatars/small/02651b31e67dd581d36137a8dc5d2822.jpg?1731507395" alt="">
+                            <span class="movie-name">Erik Padamans</span>
+                            <button class="bg-gray-900 text-white text-[12px] p-[3px] font-bold rounded-md ">PRO+</button>
+                        </div>
+                        <div class="flex gap-2">
+                            <div>
+                                <i class="fa-solid fa-heart text-gray-300 hover:text-red-500"></i>
+                                <span>720</span>
+                            </div>
+                            <div>
+                                <i class="fa-solid fa-eye text-gray-300 hover:text-blue-500"></i>
+                                <span>232k</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="card border w-[350px] h-[350px] bg-gray-100 rounded-lg p-3">
+                <div class="iamge w-full h-[85%] bg-cover bg-center bg-[url('https://cdn.dribbble.com/userupload/17267297/file/original-d4ffd32f8ed72e5857b1e85d01181812.png?format=webp&resize=400x300&vertical=center')] inline-block group relative">
+                    <div class="absolute bottom-0 hidden group-hover:block w-full h-14 shadow-lg">
+                        <div class="w-full h-full flex justify-between items-center px-5 text-white font-bold">
+                            <span>Online Movie App - Mo...</span>
+                            <div>
+                                <span class="bg-black w-10 h-10 rounded-[50%] p-2"><i class="fa-regular fa-bookmark"></i></span>
+                                <span class="bg-black w-10 h-10 rounded-[50%] p-2"><i class="fa-regular fa-heart"></i></span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="w-full h-[15%]">
+                    <div class=" f-full h-full flex justify-between items-center">
+                        <div class="flex items-center gap-2">
+                            <img class="w-10 h-10 rounded-[50%]" src="https://cdn.dribbble.com/users/1983106/avatars/small/8b723b8e958572aff6dc67cc13fc7f4d.jpg?1736834325" alt="">
+                            <span class="movie-name">Rayhan Nasir</span>
+                            <button class="bg-gray-900 text-white text-[12px] p-[3px] font-bold rounded-md ">PRO+</button>
+                        </div>
+                        <div class="flex gap-2">
+                            <div>
+                                <i class="fa-solid fa-heart text-gray-300 hover:text-red-500"></i>
+                                <span>4</span>
+                            </div>
+                            <div>
+                                <i class="fa-solid fa-eye text-gray-300 hover:text-blue-500"></i>
+                                <span>200</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="card border w-[350px] h-[350px] bg-gray-100 rounded-lg p-3">
+                <div class="iamge w-full h-[85%] bg-cover bg-center bg-[url('https://cdn.dribbble.com/userupload/43351452/file/original-8c69a5bb303f36f41784d39423cf8b92.png?crop=0x0-906x680&format=webp&resize=400x300&vertical=center')] inline-block group relative">
+                    <div class="absolute bottom-0 hidden group-hover:block w-full h-14 shadow-lg">
+                        <div class="w-full h-full flex justify-between items-center px-5 text-white font-bold">
+                            <span>Online Movie App - Mo...</span>
+                            <div>
+                                <span class="bg-black w-10 h-10 rounded-[50%] p-2"><i class="fa-regular fa-bookmark"></i></span>
+                                <span class="bg-black w-10 h-10 rounded-[50%] p-2"><i class="fa-regular fa-heart"></i></span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="w-full h-[15%]">
+                    <div class=" f-full h-full flex justify-between items-center">
+                        <div class="flex items-center gap-2">
+                            <img class="w-10 h-10 rounded-[50%]" src="https://cdn.dribbble.com/users/7354064/avatars/small/48b96d232018267af823a5713a83bfdc.png?1753521642" alt="">
+                            <span class="movie-name">Grégory Cohen</span>
+                        </div>
+                        <div class="flex gap-2">
+                            <div>
+                                <i class="fa-solid fa-heart text-gray-300 hover:text-red-500"></i>
+                                <span>7</span>
+                            </div>
+                            <div>
+                                <i class="fa-solid fa-eye text-gray-300 hover:text-blue-500"></i>
+                                <span>6.1k</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="card border w-[350px] h-[350px] bg-gray-100 rounded-lg p-3">
+                <div class="iamge w-full h-[85%] bg-cover bg-center bg-[url('https://cdn.dribbble.com/userupload/20621292/file/original-44633286ad9c83ef3fdfb29f69c0ded2.png?crop=0x0-800x600&format=webp&resize=400x300&vertical=center')] inline-block group relative">
+                    <div class="absolute bottom-0 hidden group-hover:block w-full h-14 shadow-lg">
+                        <div class="w-full h-full flex justify-between items-center px-5 text-white font-bold">
+                            <span>Online Movie App - Mo...</span>
+                            <div>
+                                <span class="bg-black w-10 h-10 rounded-[50%] p-2"><i class="fa-regular fa-bookmark"></i></span>
+                                <span class="bg-black w-10 h-10 rounded-[50%] p-2"><i class="fa-regular fa-heart"></i></span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="w-full h-[15%]">
+                    <div class=" f-full h-full flex justify-between items-center">
+                        <div class="flex items-center gap-2">
+                            <img class="w-10 h-10 rounded-[50%]" src="https://cdn.dribbble.com/users/7354064/avatars/small/48b96d232018267af823a5713a83bfdc.png?1753521642" alt="">
+                            <span class="movie-name">Grégory Cohen</span>
+                        </div>
+                        <div class="flex gap-2">
+                            <div>
+                                <i class="fa-solid fa-heart text-gray-300 hover:text-red-500"></i>
+                                <span>3</span>
+                            </div>
+                            <div>
+                                <i class="fa-solid fa-eye text-gray-300 hover:text-blue-500"></i>
+                                <span>7.8k</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="card border w-[350px] h-[350px] bg-gray-100 rounded-lg p-3">
+                <div class="iamge w-full h-[85%] bg-cover bg-center bg-[url('https://cdn.dribbble.com/userupload/30804565/file/still-cd7861a89aaf63486fbf75f9111008ed.png?format=webp&resize=400x300&vertical=center')] inline-block group relative">
+                    <div class="absolute bottom-0 hidden group-hover:block w-full h-14 shadow-lg">
+                        <div class="w-full h-full flex justify-between items-center px-5 text-white font-bold">
+                            <span>Online Movie App - Mo...</span>
+                            <div>
+                                <span class="bg-black w-10 h-10 rounded-[50%] p-2"><i class="fa-regular fa-bookmark"></i></span>
+                                <span class="bg-black w-10 h-10 rounded-[50%] p-2"><i class="fa-regular fa-heart"></i></span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="w-full h-[15%]">
+                    <div class=" f-full h-full flex justify-between items-center">
+                        <div class="flex items-center gap-2">
+                            <img class="w-10 h-10 rounded-[50%]" src="https://cdn.dribbble.com/users/1667332/avatars/small/9cc7db271826b8cf27dbbe06f78eb145.png?1749636342" alt="">
+                            <span class="movie-name">OneWeekWonder</span>
+                            <button class="bg-gray-900 text-white text-[12px] p-[3px] font-bold rounded-md ">PRO+</button>
+                        </div>
+                        <div class="flex gap-2">
+                            <div>
+                                <i class="fa-solid fa-heart text-gray-300 hover:text-red-500"></i>
+                                <span>7</span>
+                            </div>
+                            <div>
+                                <i class="fa-solid fa-eye text-gray-300 hover:text-blue-500"></i>
+                                <span>232k</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="card border w-[350px] h-[350px] bg-gray-100 rounded-lg p-3">
+                <div class="iamge w-full h-[85%] bg-cover bg-center bg-[url('https://cdn.dribbble.com/userupload/5779016/file/original-ea1f574adcbd623716064d71fa5da0a2.jpg?crop=62x0-1820x1318&format=webp&resize=400x300&vertical=center')] inline-block group relative">
+                    <div class="absolute bottom-0 hidden group-hover:block w-full h-14 shadow-lg">
+                        <div class="w-full h-full flex justify-between items-center px-5 text-white font-bold">
+                            <span>Online Movie App - Mo...</span>
+                            <div>
+                                <span class="bg-black w-10 h-10 rounded-[50%] p-2"><i class="fa-regular fa-bookmark"></i></span>
+                                <span class="bg-black w-10 h-10 rounded-[50%] p-2"><i class="fa-regular fa-heart"></i></span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="w-full h-[15%]">
+                    <div class=" f-full h-full flex justify-between items-center">
+                        <div class="flex items-center gap-2">
+                            <img class="w-10 h-10 rounded-[50%]" src="https://cdn.dribbble.com/users/4935092/avatars/small/0104a44f439e87f9da85da70aedf1cc6.jpg?1681415208" alt="">
+                            <span class="movie-name">Mohammad.Mirzaayi</span>
+                        </div>
+                        <div class="flex gap-2">
+                            <div>
+                                <i class="fa-solid fa-heart text-gray-300 hover:text-red-500"></i>
+                                <span>720</span>
+                            </div>
+                            <div>
+                                <i class="fa-solid fa-eye text-gray-300 hover:text-blue-500"></i>
+                                <span>232k</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="card border w-[350px] h-[350px] bg-gray-100 rounded-lg p-3">
+                <div class="iamge w-full h-[85%] bg-cover bg-center bg-[url('https://cdn.dribbble.com/userupload/24932858/file/original-536a3345bc776707b9fa3d054243be75.gif')] inline-block group relative">
+                    <div class="absolute bottom-0 hidden group-hover:block w-full h-14 shadow-lg">
+                        <div class="w-full h-full flex justify-between items-center px-5 text-white font-bold">
+                            <span>Online Movie App - Mo...</span>
+                            <div>
+                                <span class="bg-black w-10 h-10 rounded-[50%] p-2"><i class="fa-regular fa-bookmark"></i></span>
+                                <span class="bg-black w-10 h-10 rounded-[50%] p-2"><i class="fa-regular fa-heart"></i></span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="w-full h-[15%]">
+                    <div class=" f-full h-full flex justify-between items-center">
+                        <div class="flex items-center gap-2">
+                            <img class="w-10 h-10 rounded-[50%]" src="https://cdn.dribbble.com/users/3815841/avatars/small/3c8c6dbb1afc3c99d6d4660784022bec.jpg?1582852111" alt="">
+                            <span class="movie-name">Taka Design</span>
+                        </div>
+                        <div class="flex gap-2">
+                            <div>
+                                <i class="fa-solid fa-heart text-gray-300 hover:text-red-500"></i>
+                                <span>65</span>
+                            </div>
+                            <div>
+                                <i class="fa-solid fa-eye text-gray-300 hover:text-blue-500"></i>
+                                <span>15.1k</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="card border w-[350px] h-[350px] bg-gray-100 rounded-lg p-3">
+                <div class="iamge w-full h-[85%] bg-cover bg-center bg-[url('https://cdn.dribbble.com/userupload/33461769/file/still-0ae4fe761d8eab6a3aa579cf62a1facd.png?format=webp&resize=400x300&vertical=center')] inline-block group relative">
+                    <div class="absolute bottom-0 hidden group-hover:block w-full h-14 shadow-lg">
+                        <div class="w-full h-full flex justify-between items-center px-5 text-white font-bold">
+                            <span>Online Movie App - Mo...</span>
+                            <div>
+                                <span class="bg-black w-10 h-10 rounded-[50%] p-2"><i class="fa-regular fa-bookmark"></i></span>
+                                <span class="bg-black w-10 h-10 rounded-[50%] p-2"><i class="fa-regular fa-heart"></i></span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="w-full h-[15%]">
+                    <div class=" f-full h-full flex justify-between items-center">
+                        <div class="flex items-center gap-2">
+                            <img class="w-10 h-10 rounded-[50%]" src="https://cdn.dribbble.com/users/1421577/avatars/small/d57fb248e676d5b30f66e542eda9cdec.jpeg?1671301081" alt="">
+                            <span class="movie-name">Nhu</span>
+                        </div>
+                        <div class="flex gap-2">
+                            <div>
+                                <i class="fa-solid fa-heart text-gray-300 hover:text-red-500"></i>
+                                <span>29</span>
+                            </div>
+                            <div>
+                                <i class="fa-solid fa-eye text-gray-300 hover:text-blue-500"></i>
+                                <span>16.6k</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="card border w-[350px] h-[350px] bg-gray-100 rounded-lg p-3">
+                <div class="iamge w-full h-[85%] bg-cover bg-center bg-[url('https://cdn.dribbble.com/userupload/23964299/file/original-e3ed617f7737ce798ff0c00ac369f31f.png?format=webp&resize=400x300&vertical=center')] inline-block group relative">
+                    <div class="absolute bottom-0 hidden group-hover:block w-full h-14 shadow-lg">
+                        <div class="w-full h-full flex justify-between items-center px-5 text-white font-bold">
+                            <span>Online Movie App - Mo...</span>
+                            <div>
+                                <span class="bg-black w-10 h-10 rounded-[50%] p-2"><i class="fa-regular fa-bookmark"></i></span>
+                                <span class="bg-black w-10 h-10 rounded-[50%] p-2"><i class="fa-regular fa-heart"></i></span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="w-full h-[15%]">
+                    <div class=" f-full h-full flex justify-between items-center">
+                        <div class="flex items-center gap-2">
+                            <img class="w-10 h-10 rounded-[50%]" src="https://cdn.dribbble.com/users/2663562/avatars/normal/32e7792edc3981805eca7f152597a588.png?1587164533" alt="">
+                            <span class="movie-name">Rasslen Ansi</span>
+                        </div>
+                        <div class="flex gap-2">
+                            <div>
+                                <i class="fa-solid fa-heart text-gray-300 hover:text-red-500"></i>
+                                <span>72</span>
+                            </div>
+                            <div>
+                                <i class="fa-solid fa-eye text-gray-300 hover:text-blue-500"></i>
+                                <span>151k</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="card border w-[350px] h-[350px] bg-gray-100 rounded-lg p-3">
+                <div class="iamge w-full h-[85%] bg-cover bg-center bg-[url('https://cdn.dribbble.com/userupload/47163159/file/23cedaf9c8f7d4102ecc3f593b44b4e7.png?format=webp&resize=450x338&vertical=center')] inline-block group relative">
+                    <div class="absolute bottom-0 hidden group-hover:block w-full h-14 shadow-lg">
+                        <div class="w-full h-full flex justify-between items-center px-5 text-white font-bold">
+                            <span>Online Movie App - Mo...</span>
+                            <div>
+                                <span class="bg-black w-10 h-10 rounded-[50%] p-2"><i class="fa-regular fa-bookmark"></i></span>
+                                <span class="bg-black w-10 h-10 rounded-[50%] p-2"><i class="fa-regular fa-heart"></i></span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="w-full h-[15%]">
+                    <div class=" f-full h-full flex justify-between items-center">
+                        <div class="flex items-center gap-2">
+                            <img class="w-10 h-10 rounded-[50%]" src="../Image/coca.jpg" alt="">
+                            <span class="movie-name"> Coca Cola</span>
+                            <button class="bg-gray-900 text-white text-[12px] p-[3px] font-bold rounded-md ">PRO+</button>
+                        </div>
+                        <div class="flex gap-2">
+                            <div>
+                                <i class="fa-solid fa-heart text-gray-300 hover:text-red-500"></i>
+                                <span>720</span>
+                            </div>
+                            <div>
+                                <i class="fa-solid fa-eye text-gray-300 hover:text-blue-500"></i>
+                                <span>232k</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="card border w-[350px] h-[350px] bg-gray-100 rounded-lg p-3">
+                <div class="iamge w-full h-[85%] bg-cover bg-center bg-[url('https://cdn.dribbble.com/userupload/47136772/file/fc0aee7c47340ff850b75e71f3d5f8e1.jpg?format=webp&resize=400x300&vertical=center')] inline-block group relative">
+                    <div class="absolute bottom-0 hidden group-hover:block w-full h-14 shadow-lg">
+                        <div class="w-full h-full flex justify-between items-center px-5 text-white font-bold">
+                            <span>Online Movie App - Mo...</span>
+                            <div>
+                                <span class="bg-black w-10 h-10 rounded-[50%] p-2"><i class="fa-regular fa-bookmark"></i></span>
+                                <span class="bg-black w-10 h-10 rounded-[50%] p-2"><i class="fa-regular fa-heart"></i></span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="w-full h-[15%]">
+                    <div class=" f-full h-full flex justify-between items-center">
+                        <div class="flex items-center gap-2">
+                            <img class="w-10 h-10 rounded-[50%]" src="../Image/coca.jpg" alt="">
+                            <span class="movie-name"> Coca Cola</span>
+                            <button class="bg-gray-900 text-white text-[12px] p-[3px] font-bold rounded-md ">PRO+</button>
+                        </div>
+                        <div class="flex gap-2">
+                            <div>
+                                <i class="fa-solid fa-heart text-gray-300 hover:text-red-500"></i>
+                                <span>720</span>
+                            </div>
+                            <div>
+                                <i class="fa-solid fa-eye text-gray-300 hover:text-blue-500"></i>
+                                <span>232k</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="card border w-[350px] h-[350px] bg-gray-100 rounded-lg p-3">
+                <div class="iamge w-full h-[85%] bg-cover bg-center bg-[url('https://cdn.dribbble.com/userupload/24999492/file/original-12d690b2c504aebc39d67f39c3125154.png?format=webp&resize=400x300&vertical=center')] inline-block group relative">
+                    <div class="absolute bottom-0 hidden group-hover:block w-full h-14 shadow-lg">
+                        <div class="w-full h-full flex justify-between items-center px-5 text-white font-bold">
+                            <span>Online Movie App - Mo...</span>
+                            <div>
+                                <span class="bg-black w-10 h-10 rounded-[50%] p-2"><i class="fa-regular fa-bookmark"></i></span>
+                                <span class="bg-black w-10 h-10 rounded-[50%] p-2"><i class="fa-regular fa-heart"></i></span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="w-full h-[15%]">
+                    <div class=" f-full h-full flex justify-between items-center">
+                        <div class="flex items-center gap-2">
+                            <img class="w-10 h-10 rounded-[50%]" src="../Image/coca.jpg" alt="">
+                            <span class="movie-name"> Coca Cola</span>
+                            <button class="bg-gray-900 text-white text-[12px] p-[3px] font-bold rounded-md ">PRO+</button>
+                        </div>
+                        <div class="flex gap-2">
+                            <div>
+                                <i class="fa-solid fa-heart text-gray-300 hover:text-red-500"></i>
+                                <span>720</span>
+                            </div>
+                            <div>
+                                <i class="fa-solid fa-eye text-gray-300 hover:text-blue-500"></i>
+                                <span>232k</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="card border w-[350px] h-[350px] bg-gray-100 rounded-lg p-3">
+                <div class="iamge w-full h-[85%] bg-cover bg-center bg-[url('https://cdn.dribbble.com/userupload/43059750/file/original-a82ee2ab5357f1f1ed06169ba6cf22f4.png?format=webp&resize=400x300&vertical=center')] inline-block group relative">
+                    <div class="absolute bottom-0 hidden group-hover:block w-full h-14 shadow-lg">
+                        <div class="w-full h-full flex justify-between items-center px-5 text-white font-bold">
+                            <span>Online Movie App - Mo...</span>
+                            <div>
+                                <span class="bg-black w-10 h-10 rounded-[50%] p-2"><i class="fa-regular fa-bookmark"></i></span>
+                                <span class="bg-black w-10 h-10 rounded-[50%] p-2"><i class="fa-regular fa-heart"></i></span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="w-full h-[15%]">
+                    <div class=" f-full h-full flex justify-between items-center">
+                        <div class="flex items-center gap-2">
+                            <img class="w-10 h-10 rounded-[50%]" src="../Image/coca.jpg" alt="">
+                            <span class="movie-name"> Coca Cola</span>
+                            <button class="bg-gray-900 text-white text-[12px] p-[3px] font-bold rounded-md ">PRO+</button>
+                        </div>
+                        <div class="flex gap-2">
+                            <div>
+                                <i class="fa-solid fa-heart text-gray-300 hover:text-red-500"></i>
+                                <span>720</span>
+                            </div>
+                            <div>
+                                <i class="fa-solid fa-eye text-gray-300 hover:text-blue-500"></i>
+                                <span>232k</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="card border w-[350px] h-[350px] bg-gray-100 rounded-lg p-3">
+                <div class="iamge w-full h-[85%] bg-cover bg-center bg-[url('https://cdn.dribbble.com/userupload/41976808/file/original-6f31f4a984675aa58b049b3f1f51333c.png?format=webp&resize=400x300&vertical=center')] inline-block group relative">
+                    <div class="absolute bottom-0 hidden group-hover:block w-full h-14 shadow-lg">
+                        <div class="w-full h-full flex justify-between items-center px-5 text-white font-bold">
+                            <span>Online Movie App - Mo...</span>
+                            <div>
+                                <span class="bg-black w-10 h-10 rounded-[50%] p-2"><i class="fa-regular fa-bookmark"></i></span>
+                                <span class="bg-black w-10 h-10 rounded-[50%] p-2"><i class="fa-regular fa-heart"></i></span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="w-full h-[15%]">
+                    <div class=" f-full h-full flex justify-between items-center">
+                        <div class="flex items-center gap-2">
+                            <img class="w-10 h-10 rounded-[50%]" src="../Image/coca.jpg" alt="">
+                            <span class="movie-name"> Coca Cola</span>
+                            <button class="bg-gray-900 text-white text-[12px] p-[3px] font-bold rounded-md ">PRO+</button>
+                        </div>
+                        <div class="flex gap-2">
+                            <div>
+                                <i class="fa-solid fa-heart text-gray-300 hover:text-red-500"></i>
+                                <span>720</span>
+                            </div>
+                            <div>
+                                <i class="fa-solid fa-eye text-gray-300 hover:text-blue-500"></i>
+                                <span>232k</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="card border w-[350px] h-[350px] bg-gray-100 rounded-lg p-3">
+                <div class="iamge w-full h-[85%] bg-cover bg-center bg-[url('https://cdn.dribbble.com/userupload/13909430/file/original-d0a85b37cb0ce421a70f831e418771ad.png?format=webp&resize=400x300&vertical=center')] inline-block group relative">
+                    <div class="absolute bottom-0 hidden group-hover:block w-full h-14 shadow-lg">
+                        <div class="w-full h-full flex justify-between items-center px-5 text-white font-bold">
+                            <span>Online Movie App - Mo...</span>
+                            <div>
+                                <span class="bg-black w-10 h-10 rounded-[50%] p-2"><i class="fa-regular fa-bookmark"></i></span>
+                                <span class="bg-black w-10 h-10 rounded-[50%] p-2"><i class="fa-regular fa-heart"></i></span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="w-full h-[15%]">
+                    <div class=" f-full h-full flex justify-between items-center">
+                        <div class="flex items-center gap-2">
+                            <img class="w-10 h-10 rounded-[50%]" src="../Image/coca.jpg" alt="">
+                            <span class="movie-name"> Coca Cola</span>
+                            <button class="bg-gray-900 text-white text-[12px] p-[3px] font-bold rounded-md ">PRO+</button>
+                        </div>
+                        <div class="flex gap-2">
+                            <div>
+                                <i class="fa-solid fa-heart text-gray-300 hover:text-red-500"></i>
+                                <span>720</span>
+                            </div>
+                            <div>
+                                <i class="fa-solid fa-eye text-gray-300 hover:text-blue-500"></i>
+                                <span>232k</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="card border w-[350px] h-[350px] bg-gray-100 rounded-lg p-3">
+                <div class="iamge w-full h-[85%] bg-cover bg-center bg-[url('https://cdn.dribbble.com/userupload/10893871/file/original-975ddc17091b93ecc3ae595e1beab2fa.png?format=webp&resize=400x300&vertical=center')] inline-block group relative">
+                    <div class="absolute bottom-0 hidden group-hover:block w-full h-14 shadow-lg">
+                        <div class="w-full h-full flex justify-between items-center px-5 text-white font-bold">
+                            <span>Online Movie App - Mo...</span>
+                            <div>
+                                <span class="bg-black w-10 h-10 rounded-[50%] p-2"><i class="fa-regular fa-bookmark"></i></span>
+                                <span class="bg-black w-10 h-10 rounded-[50%] p-2"><i class="fa-regular fa-heart"></i></span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="w-full h-[15%]">
+                    <div class=" f-full h-full flex justify-between items-center">
+                        <div class="flex items-center gap-2">
+                            <img class="w-10 h-10 rounded-[50%]" src="../Image/coca.jpg" alt="">
+                            <span class="movie-name"> Coca Cola</span>
+                            <button class="bg-gray-900 text-white text-[12px] p-[3px] font-bold rounded-md ">PRO+</button>
+                        </div>
+                        <div class="flex gap-2">
+                            <div>
+                                <i class="fa-solid fa-heart text-gray-300 hover:text-red-500"></i>
+                                <span>720</span>
+                            </div>
+                            <div>
+                                <i class="fa-solid fa-eye text-gray-300 hover:text-blue-500"></i>
+                                <span>232k</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="card border w-[350px] h-[350px] bg-gray-100 rounded-lg p-3">
+                <div class="iamge w-full h-[85%] bg-cover bg-center bg-[url('https://cdn.dribbble.com/userupload/11272308/file/original-bcfe81872023761850d947e82f5409d0.png?format=webp&resize=400x300&vertical=center')] inline-block group relative">
+                    <div class="absolute bottom-0 hidden group-hover:block w-full h-14 shadow-lg">
+                        <div class="w-full h-full flex justify-between items-center px-5 text-white font-bold">
+                            <span>Online Movie App - Mo...</span>
+                            <div>
+                                <span class="bg-black w-10 h-10 rounded-[50%] p-2"><i class="fa-regular fa-bookmark"></i></span>
+                                <span class="bg-black w-10 h-10 rounded-[50%] p-2"><i class="fa-regular fa-heart"></i></span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="w-full h-[15%]">
+                    <div class=" f-full h-full flex justify-between items-center">
+                        <div class="flex items-center gap-2">
+                            <img class="w-10 h-10 rounded-[50%]" src="../Image/coca.jpg" alt="">
+                            <span class="movie-name"> Coca Cola</span>
+                            <button class="bg-gray-900 text-white text-[12px] p-[3px] font-bold rounded-md ">PRO+</button>
+                        </div>
+                        <div class="flex gap-2">
+                            <div>
+                                <i class="fa-solid fa-heart text-gray-300 hover:text-red-500"></i>
+                                <span>720</span>
+                            </div>
+                            <div>
+                                <i class="fa-solid fa-eye text-gray-300 hover:text-blue-500"></i>
+                                <span>232k</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="card border w-[350px] h-[350px] bg-gray-100 rounded-lg p-3">
+                <div class="iamge w-full h-[85%] bg-cover bg-center bg-[url('https://cdn.dribbble.com/userupload/18201755/file/original-0149a74c49e266a39b27e6d95df8a2e5.jpg?format=webp&resize=400x300&vertical=center')] inline-block group relative">
+                    <div class="absolute bottom-0 hidden group-hover:block w-full h-14 shadow-lg">
+                        <div class="w-full h-full flex justify-between items-center px-5 text-white font-bold">
+                            <span>Online Movie App - Mo...</span>
+                            <div>
+                                <span class="bg-black w-10 h-10 rounded-[50%] p-2"><i class="fa-regular fa-bookmark"></i></span>
+                                <span class="bg-black w-10 h-10 rounded-[50%] p-2"><i class="fa-regular fa-heart"></i></span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="w-full h-[15%]">
+                    <div class=" f-full h-full flex justify-between items-center">
+                        <div class="flex items-center gap-2">
+                            <img class="w-10 h-10 rounded-[50%]" src="../Image/coca.jpg" alt="">
+                            <span class="movie-name"> Coca Cola</span>
+                            <button class="bg-gray-900 text-white text-[12px] p-[3px] font-bold rounded-md ">PRO+</button>
+                        </div>
+                        <div class="flex gap-2">
+                            <div>
+                                <i class="fa-solid fa-heart text-gray-300 hover:text-red-500"></i>
+                                <span>720</span>
+                            </div>
+                            <div>
+                                <i class="fa-solid fa-eye text-gray-300 hover:text-blue-500"></i>
+                                <span>232k</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="card border w-[350px] h-[350px] bg-gray-100 rounded-lg p-3">
+                <div class="iamge w-full h-[85%] bg-cover bg-center bg-[url('https://cdn.dribbble.com/userupload/15085582/file/original-986b1edba2b9f011dd1b551633963d6d.png?format=webp&resize=400x300&vertical=center')] inline-block group relative">
+                    <div class="absolute bottom-0 hidden group-hover:block w-full h-14 shadow-lg">
+                        <div class="w-full h-full flex justify-between items-center px-5 text-white font-bold">
+                            <span>Online Movie App - Mo...</span>
+                            <div>
+                                <span class="bg-black w-10 h-10 rounded-[50%] p-2"><i class="fa-regular fa-bookmark"></i></span>
+                                <span class="bg-black w-10 h-10 rounded-[50%] p-2"><i class="fa-regular fa-heart"></i></span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="w-full h-[15%]">
+                    <div class=" f-full h-full flex justify-between items-center">
+                        <div class="flex items-center gap-2">
+                            <img class="w-10 h-10 rounded-[50%]" src="../Image/coca.jpg" alt="">
+                            <span class="movie-name"> Coca Cola</span>
+                            <button class="bg-gray-900 text-white text-[12px] p-[3px] font-bold rounded-md ">PRO+</button>
+                        </div>
+                        <div class="flex gap-2">
+                            <div>
+                                <i class="fa-solid fa-heart text-gray-300 hover:text-red-500"></i>
+                                <span>720</span>
+                            </div>
+                            <div>
+                                <i class="fa-solid fa-eye text-gray-300 hover:text-blue-500"></i>
+                                <span>232k</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="card border w-[350px] h-[350px] bg-gray-100 rounded-lg p-3">
+                <div class="iamge w-full h-[85%] bg-cover bg-center bg-[url('https://cdn.dribbble.com/userupload/45262048/file/ab1611a9a45708e94b0b4eff3cc852fb.png?format=webp&resize=400x300&vertical=center')] inline-block group relative">
+                    <div class="absolute bottom-0 hidden group-hover:block w-full h-14 shadow-lg">
+                        <div class="w-full h-full flex justify-between items-center px-5 text-white font-bold">
+                            <span>Online Movie App - Mo...</span>
+                            <div>
+                                <span class="bg-black w-10 h-10 rounded-[50%] p-2"><i class="fa-regular fa-bookmark"></i></span>
+                                <span class="bg-black w-10 h-10 rounded-[50%] p-2"><i class="fa-regular fa-heart"></i></span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="w-full h-[15%]">
+                    <div class=" f-full h-full flex justify-between items-center">
+                        <div class="flex items-center gap-2">
+                            <img class="w-10 h-10 rounded-[50%]" src="../Image/coca.jpg" alt="">
+                            <span class="movie-name"> Coca Cola</span>
+                            <button class="bg-gray-900 text-white text-[12px] p-[3px] font-bold rounded-md ">PRO+</button>
+                        </div>
+                        <div class="flex gap-2">
+                            <div>
+                                <i class="fa-solid fa-heart text-gray-300 hover:text-red-500"></i>
+                                <span>720</span>
+                            </div>
+                            <div>
+                                <i class="fa-solid fa-eye text-gray-300 hover:text-blue-500"></i>
+                                <span>232k</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="card border w-[350px] h-[350px] bg-gray-100 rounded-lg p-3">
+                <div class="iamge w-full h-[85%] bg-cover bg-center bg-[url('https://cdn.dribbble.com/userupload/45323765/file/3bc751556aa2a57e03bfcfcaaee48e53.png?crop=0x1-500x376&format=webp&resize=400x300&vertical=center')] inline-block group relative">
+                    <div class="absolute bottom-0 hidden group-hover:block w-full h-14 shadow-lg">
+                        <div class="w-full h-full flex justify-between items-center px-5 text-white font-bold">
+                            <span>Online Movie App - Mo...</span>
+                            <div>
+                                <span class="bg-black w-10 h-10 rounded-[50%] p-2"><i class="fa-regular fa-bookmark"></i></span>
+                                <span class="bg-black w-10 h-10 rounded-[50%] p-2"><i class="fa-regular fa-heart"></i></span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="w-full h-[15%]">
+                    <div class=" f-full h-full flex justify-between items-center">
+                        <div class="flex items-center gap-2">
+                            <img class="w-10 h-10 rounded-[50%]" src="../Image/coca.jpg" alt="">
+                            <span class="movie-name"> Coca Cola</span>
+                            <button class="bg-gray-900 text-white text-[12px] p-[3px] font-bold rounded-md ">PRO+</button>
+                        </div>
+                        <div class="flex gap-2">
+                            <div>
+                                <i class="fa-solid fa-heart text-gray-300 hover:text-red-500"></i>
+                                <span>720</span>
+                            </div>
+                            <div>
+                                <i class="fa-solid fa-eye text-gray-300 hover:text-blue-500"></i>
+                                <span>232k</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="card border w-[350px] h-[350px] bg-gray-100 rounded-lg p-3">
+                <div class="iamge w-full h-[85%] bg-cover bg-center bg-[url('https://cdn.dribbble.com/userupload/32038126/file/original-7f34560e7cb9e8d24e9c39cc25494a22.png?format=webp&resize=400x300&vertical=center')] inline-block group relative">
+                    <div class="absolute bottom-0 hidden group-hover:block w-full h-14 shadow-lg">
+                        <div class="w-full h-full flex justify-between items-center px-5 text-white font-bold">
+                            <span>Online Movie App - Mo...</span>
+                            <div>
+                                <span class="bg-black w-10 h-10 rounded-[50%] p-2"><i class="fa-regular fa-bookmark"></i></span>
+                                <span class="bg-black w-10 h-10 rounded-[50%] p-2"><i class="fa-regular fa-heart"></i></span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="w-full h-[15%]">
+                    <div class=" f-full h-full flex justify-between items-center">
+                        <div class="flex items-center gap-2">
+                            <img class="w-10 h-10 rounded-[50%]" src="../Image/coca.jpg" alt="">
+                            <span class="movie-name"> Coca Cola</span>
+                            <button class="bg-gray-900 text-white text-[12px] p-[3px] font-bold rounded-md ">PRO+</button>
+                        </div>
+                        <div class="flex gap-2">
+                            <div>
+                                <i class="fa-solid fa-heart text-gray-300 hover:text-red-500"></i>
+                                <span>720</span>
+                            </div>
+                            <div>
+                                <i class="fa-solid fa-eye text-gray-300 hover:text-blue-500"></i>
+                                <span>232k</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="card border w-[350px] h-[350px] bg-gray-100 rounded-lg p-3">
+                <div class="iamge w-full h-[85%] bg-cover bg-center bg-[url('https://cdn.dribbble.com/userupload/45771316/file/418a43d6a0e4bcc0870101ccc4436d71.png?format=webp&resize=400x300&vertical=center')] inline-block group relative">
+                    <div class="absolute bottom-0 hidden group-hover:block w-full h-14 shadow-lg">
+                        <div class="w-full h-full flex justify-between items-center px-5 text-white font-bold">
+                            <span>Online Movie App - Mo...</span>
+                            <div>
+                                <span class="bg-black w-10 h-10 rounded-[50%] p-2"><i class="fa-regular fa-bookmark"></i></span>
+                                <span class="bg-black w-10 h-10 rounded-[50%] p-2"><i class="fa-regular fa-heart"></i></span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="w-full h-[15%]">
+                    <div class=" f-full h-full flex justify-between items-center">
+                        <div class="flex items-center gap-2">
+                            <img class="w-10 h-10 rounded-[50%]" src="../Image/coca.jpg" alt="">
+                            <span class="movie-name"> Coca Cola</span>
+                            <button class="bg-gray-900 text-white text-[12px] p-[3px] font-bold rounded-md ">PRO+</button>
+                        </div>
+                        <div class="flex gap-2">
+                            <div>
+                                <i class="fa-solid fa-heart text-gray-300 hover:text-red-500"></i>
+                                <span>720</span>
+                            </div>
+                            <div>
+                                <i class="fa-solid fa-eye text-gray-300 hover:text-blue-500"></i>
+                                <span>232k</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="card border w-[350px] h-[350px] bg-gray-100 rounded-lg p-3">
+                <div class="iamge w-full h-[85%] bg-cover bg-center bg-[url('https://cdn.dribbble.com/userupload/44947224/file/29011287c616d5eaaf9e178e2392cfd4.jpg?format=webp&resize=400x300&vertical=center')] inline-block group relative">
+                    <div class="absolute bottom-0 hidden group-hover:block w-full h-14 shadow-lg">
+                        <div class="w-full h-full flex justify-between items-center px-5 text-white font-bold">
+                            <span>Online Movie App - Mo...</span>
+                            <div>
+                                <span class="bg-black w-10 h-10 rounded-[50%] p-2"><i class="fa-regular fa-bookmark"></i></span>
+                                <span class="bg-black w-10 h-10 rounded-[50%] p-2"><i class="fa-regular fa-heart"></i></span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="w-full h-[15%]">
+                    <div class=" f-full h-full flex justify-between items-center">
+                        <div class="flex items-center gap-2">
+                            <img class="w-10 h-10 rounded-[50%]" src="../Image/coca.jpg" alt="">
+                            <span class="movie-name"> Coca Cola</span>
+                            <button class="bg-gray-900 text-white text-[12px] p-[3px] font-bold rounded-md ">PRO+</button>
+                        </div>
+                        <div class="flex gap-2">
+                            <div>
+                                <i class="fa-solid fa-heart text-gray-300 hover:text-red-500"></i>
+                                <span>720</span>
+                            </div>
+                            <div>
+                                <i class="fa-solid fa-eye text-gray-300 hover:text-blue-500"></i>
+                                <span>232k</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="card border w-[350px] h-[350px] bg-gray-100 rounded-lg p-3">
+                <div class="iamge w-full h-[85%] bg-cover bg-center bg-[url('https://cdn.dribbble.com/userupload/13170580/file/original-8b54351992187cb067bb1539ac9cd903.png?format=webp&resize=400x300&vertical=center')] inline-block group relative">
+                    <div class="absolute bottom-0 hidden group-hover:block w-full h-14 shadow-lg">
+                        <div class="w-full h-full flex justify-between items-center px-5 text-white font-bold">
+                            <span>Online Movie App - Mo...</span>
+                            <div>
+                                <span class="bg-black w-10 h-10 rounded-[50%] p-2"><i class="fa-regular fa-bookmark"></i></span>
+                                <span class="bg-black w-10 h-10 rounded-[50%] p-2"><i class="fa-regular fa-heart"></i></span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="w-full h-[15%]">
+                    <div class=" f-full h-full flex justify-between items-center">
+                        <div class="flex items-center gap-2">
+                            <img class="w-10 h-10 rounded-[50%]" src="../Image/coca.jpg" alt="">
+                            <span class="movie-name"> Coca Cola</span>
+                            <button class="bg-gray-900 text-white text-[12px] p-[3px] font-bold rounded-md ">PRO+</button>
+                        </div>
+                        <div class="flex gap-2">
+                            <div>
+                                <i class="fa-solid fa-heart text-gray-300 hover:text-red-500"></i>
+                                <span>720</span>
+                            </div>
+                            <div>
+                                <i class="fa-solid fa-eye text-gray-300 hover:text-blue-500"></i>
+                                <span>232k</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="card border w-[350px] h-[350px] bg-gray-100 rounded-lg p-3">
+                <div class="iamge w-full h-[85%] bg-cover bg-center bg-[url('https://cdn.dribbble.com/userupload/15085582/file/original-986b1edba2b9f011dd1b551633963d6d.png?format=webp&resize=400x300&vertical=center')] inline-block group relative">
+                    <div class="absolute bottom-0 hidden group-hover:block w-full h-14 shadow-lg">
+                        <div class="w-full h-full flex justify-between items-center px-5 text-white font-bold">
+                            <span>Online Movie App - Mo...</span>
+                            <div>
+                                <span class="bg-black w-10 h-10 rounded-[50%] p-2"><i class="fa-regular fa-bookmark"></i></span>
+                                <span class="bg-black w-10 h-10 rounded-[50%] p-2"><i class="fa-regular fa-heart"></i></span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="w-full h-[15%]">
+                    <div class=" f-full h-full flex justify-between items-center">
+                        <div class="flex items-center gap-2">
+                            <img class="w-10 h-10 rounded-[50%]" src="../Image/coca.jpg" alt="">
+                            <span class="movie-name"> Coca Cola</span>
+                            <button class="bg-gray-900 text-white text-[12px] p-[3px] font-bold rounded-md ">PRO+</button>
+                        </div>
+                        <div class="flex gap-2">
+                            <div>
+                                <i class="fa-solid fa-heart text-gray-300 hover:text-red-500"></i>
+                                <span>720</span>
+                            </div>
+                            <div>
+                                <i class="fa-solid fa-eye text-gray-300 hover:text-blue-500"></i>
+                                <span>232k</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="card border w-[350px] h-[350px] bg-gray-100 rounded-lg p-3">
+                <div class="iamge w-full h-[85%] bg-cover bg-center bg-[url('https://cdn.dribbble.com/userupload/11938343/file/still-7c6b99d89e3a8f21104509ff763603ce.png?format=webp&resize=400x300&vertical=center')] inline-block group relative">
+                    <div class="absolute bottom-0 hidden group-hover:block w-full h-14 shadow-lg">
+                        <div class="w-full h-full flex justify-between items-center px-5 text-white font-bold">
+                            <span>Online Movie App - Mo...</span>
+                            <div>
+                                <span class="bg-black w-10 h-10 rounded-[50%] p-2"><i class="fa-regular fa-bookmark"></i></span>
+                                <span class="bg-black w-10 h-10 rounded-[50%] p-2"><i class="fa-regular fa-heart"></i></span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="w-full h-[15%]">
+                    <div class=" f-full h-full flex justify-between items-center">
+                        <div class="flex items-center gap-2">
+                            <img class="w-10 h-10 rounded-[50%]" src="../Image/coca.jpg" alt="">
+                            <span class="movie-name"> Coca Cola</span>
+                            <button class="bg-gray-900 text-white text-[12px] p-[3px] font-bold rounded-md ">PRO+</button>
+                        </div>
+                        <div class="flex gap-2">
+                            <div>
+                                <i class="fa-solid fa-heart text-gray-300 hover:text-red-500"></i>
+                                <span>720</span>
+                            </div>
+                            <div>
+                                <i class="fa-solid fa-eye text-gray-300 hover:text-blue-500"></i>
+                                <span>232k</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="card border w-[350px] h-[350px] bg-gray-100 rounded-lg p-3">
+                <div class="iamge w-full h-[85%] bg-cover bg-center bg-[url('https://cdn.dribbble.com/userupload/4833192/file/still-df3950c87e6699ff81e098096d4f4bac.png?format=webp&resize=400x300&vertical=center')] inline-block group relative">
+                    <div class="absolute bottom-0 hidden group-hover:block w-full h-14 shadow-lg">
+                        <div class="w-full h-full flex justify-between items-center px-5 text-white font-bold">
+                            <span>Online Movie App - Mo...</span>
+                            <div>
+                                <span class="bg-black w-10 h-10 rounded-[50%] p-2"><i class="fa-regular fa-bookmark"></i></span>
+                                <span class="bg-black w-10 h-10 rounded-[50%] p-2"><i class="fa-regular fa-heart"></i></span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="w-full h-[15%]">
+                    <div class=" f-full h-full flex justify-between items-center">
+                        <div class="flex items-center gap-2">
+                            <img class="w-10 h-10 rounded-[50%]" src="../Image/coca.jpg" alt="">
+                            <span class="movie-name"> Coca Cola</span>
+                            <button class="bg-gray-900 text-white text-[12px] p-[3px] font-bold rounded-md ">PRO+</button>
+                        </div>
+                        <div class="flex gap-2">
+                            <div>
+                                <i class="fa-solid fa-heart text-gray-300 hover:text-red-500"></i>
+                                <span>720</span>
+                            </div>
+                            <div>
+                                <i class="fa-solid fa-eye text-gray-300 hover:text-blue-500"></i>
+                                <span>232k</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="card border w-[350px] h-[350px] bg-gray-100 rounded-lg p-3">
+                <div class="iamge w-full h-[85%] bg-cover bg-center bg-[url('https://cdn.dribbble.com/userupload/34169916/file/original-0db0c72b887498d594701ed2a1c83199.jpg?format=webp&resize=400x300&vertical=center')] inline-block group relative">
+                    <div class="absolute bottom-0 hidden group-hover:block w-full h-14 shadow-lg">
+                        <div class="w-full h-full flex justify-between items-center px-5 text-white font-bold">
+                            <span>Online Movie App - Mo...</span>
+                            <div>
+                                <span class="bg-black w-10 h-10 rounded-[50%] p-2"><i class="fa-regular fa-bookmark"></i></span>
+                                <span class="bg-black w-10 h-10 rounded-[50%] p-2"><i class="fa-regular fa-heart"></i></span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="w-full h-[15%]">
+                    <div class=" f-full h-full flex justify-between items-center">
+                        <div class="flex items-center gap-2">
+                            <img class="w-10 h-10 rounded-[50%]" src="../Image/coca.jpg" alt="">
+                            <span class="movie-name"> Coca Cola</span>
+                            <button class="bg-gray-900 text-white text-[12px] p-[3px] font-bold rounded-md ">PRO+</button>
+                        </div>
+                        <div class="flex gap-2">
+                            <div>
+                                <i class="fa-solid fa-heart text-gray-300 hover:text-red-500"></i>
+                                <span>720</span>
+                            </div>
+                            <div>
+                                <i class="fa-solid fa-eye text-gray-300 hover:text-blue-500"></i>
+                                <span>232k</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="card border w-[350px] h-[350px] bg-gray-100 rounded-lg p-3">
+                <div class="iamge w-full h-[85%] bg-cover bg-center bg-[url('https://cdn.dribbble.com/userupload/46877361/file/7f4f85e1335f0fb32e5b8330cb7d5403.png?crop=0x0-3201x2401&format=webp&resize=400x300&vertical=center')] inline-block group relative">
+                    <div class="absolute bottom-0 hidden group-hover:block w-full h-14 shadow-lg">
+                        <div class="w-full h-full flex justify-between items-center px-5 text-white font-bold">
+                            <span>Online Movie App - Mo...</span>
+                            <div>
+                                <span class="bg-black w-10 h-10 rounded-[50%] p-2"><i class="fa-regular fa-bookmark"></i></span>
+                                <span class="bg-black w-10 h-10 rounded-[50%] p-2"><i class="fa-regular fa-heart"></i></span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="w-full h-[15%]">
+                    <div class=" f-full h-full flex justify-between items-center">
+                        <div class="flex items-center gap-2">
+                            <img class="w-10 h-10 rounded-[50%]" src="../Image/coca.jpg" alt="">
+                            <span class="movie-name"> Coca Cola</span>
+                            <button class="bg-gray-900 text-white text-[12px] p-[3px] font-bold rounded-md ">PRO+</button>
+                        </div>
+                        <div class="flex gap-2">
+                            <div>
+                                <i class="fa-solid fa-heart text-gray-300 hover:text-red-500"></i>
+                                <span>720</span>
+                            </div>
+                            <div>
+                                <i class="fa-solid fa-eye text-gray-300 hover:text-blue-500"></i>
+                                <span>232k</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="card border w-[350px] h-[350px] bg-gray-100 rounded-lg p-3">
+                <div class="iamge w-full h-[85%] bg-cover bg-center bg-[url('https://cdn.dribbble.com/userupload/31098590/file/original-1adc65eb5988c394f6ee3789b3dd2a6e.jpg?format=webp&resize=400x300&vertical=center')] inline-block group relative">
+                    <div class="absolute bottom-0 hidden group-hover:block w-full h-14 shadow-lg">
+                        <div class="w-full h-full flex justify-between items-center px-5 text-white font-bold">
+                            <span>Online Movie App - Mo...</span>
+                            <div>
+                                <span class="bg-black w-10 h-10 rounded-[50%] p-2"><i class="fa-regular fa-bookmark"></i></span>
+                                <span class="bg-black w-10 h-10 rounded-[50%] p-2"><i class="fa-regular fa-heart"></i></span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="w-full h-[15%]">
+                    <div class=" f-full h-full flex justify-between items-center">
+                        <div class="flex items-center gap-2">
+                            <img class="w-10 h-10 rounded-[50%]" src="../Image/coca.jpg" alt="">
+                            <span class="movie-name"> Coca Cola</span>
+                            <button class="bg-gray-900 text-white text-[12px] p-[3px] font-bold rounded-md ">PRO+</button>
+                        </div>
+                        <div class="flex gap-2">
+                            <div>
+                                <i class="fa-solid fa-heart text-gray-300 hover:text-red-500"></i>
+                                <span>720</span>
+                            </div>
+                            <div>
+                                <i class="fa-solid fa-eye text-gray-300 hover:text-blue-500"></i>
+                                <span>232k</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="card border w-[350px] h-[350px] bg-gray-100 rounded-lg p-3">
+                <div class="iamge w-full h-[85%] bg-cover bg-center bg-[url('https://cdn.dribbble.com/userupload/19793532/file/original-a3cb182a6471cb0d216aa6c8cd22dbb5.png?format=webp&resize=400x300&vertical=center')] inline-block group relative">
+                    <div class="absolute bottom-0 hidden group-hover:block w-full h-14 shadow-lg">
+                        <div class="w-full h-full flex justify-between items-center px-5 text-white font-bold">
+                            <span>Online Movie App - Mo...</span>
+                            <div>
+                                <span class="bg-black w-10 h-10 rounded-[50%] p-2"><i class="fa-regular fa-bookmark"></i></span>
+                                <span class="bg-black w-10 h-10 rounded-[50%] p-2"><i class="fa-regular fa-heart"></i></span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="w-full h-[15%]">
+                    <div class=" f-full h-full flex justify-between items-center">
+                        <div class="flex items-center gap-2">
+                            <img class="w-10 h-10 rounded-[50%]" src="../Image/coca.jpg" alt="">
+                            <span class="movie-name"> Coca Cola</span>
+                            <button class="bg-gray-900 text-white text-[12px] p-[3px] font-bold rounded-md ">PRO+</button>
+                        </div>
+                        <div class="flex gap-2">
+                            <div>
+                                <i class="fa-solid fa-heart text-gray-300 hover:text-red-500"></i>
+                                <span>720</span>
+                            </div>
+                            <div>
+                                <i class="fa-solid fa-eye text-gray-300 hover:text-blue-500"></i>
+                                <span>232k</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="w-full h-full sign-up mt-5 mb-5 flex justify-center items-center ">
+        <button class="px-8 py-4 bg-gray-700 rounded-[20px] text-white hover:bg-gray-900 cursor-pointer">Sign Up To Continue</button>
+    </div>
+
+    <div class=" w-full h-full overflow-hidden w-full bg-gray-100 py-4">
+    
+        <div class="flex gap-6 w-max hover:[animation-play-state:paused]" style="animation: scroll 20s linear infinite;">
+            
+            <!-- Items -->
+            <div class="w-64 h-40 bg-pink-400 rounded-lg flex items-center justify-center text-white">
+                <img class="w-full h-full " src="https://cdn.dribbble.com/userupload/20839746/file/original-47a9f747b505403b7f44bee8750aeaaf.png?crop=40x0-849x607&format=webp&resize=400x300&vertical=center" alt="">
+            </div>
+            <div class="w-64 h-40 bg-pink-400 rounded-lg flex items-center justify-center text-white">
+                <img class="w-full h-full " src="https://cdn.dribbble.com/userupload/24229832/file/original-b48d78319696954be6c77169981e3c30.png?format=webp&resize=400x300&vertical=center" alt="">
+            </div>
+            <div class="w-64 h-40 bg-pink-400 rounded-lg flex items-center justify-center text-white">
+                <img class="w-full h-full " src="https://cdn.dribbble.com/userupload/24788085/file/still-c5199561ba73b74732bcdbd56cccb61c.png?format=webp&resize=400x300&vertical=center" alt="">
+            </div>
+            <div class="w-64 h-40 bg-pink-400 rounded-lg flex items-center justify-center text-white">
+                <img class="w-full h-full " src="https://cdn.dribbble.com/userupload/41997058/file/original-cd5dd386c0ecbd22d55074fc96581ca3.jpg?format=webp&resize=400x300&vertical=center" alt="">
+            </div>
+            <div class="w-64 h-40 bg-pink-400 rounded-lg flex items-center justify-center text-white">
+                <img class="w-full h-full " src="https://cdn.dribbble.com/userupload/46565313/file/d741a8a068ef0da79573fb74cffb2e4d.png?format=webp&resize=400x300&vertical=center" alt="">
+            </div>
+            <div class="w-64 h-40 bg-pink-400 rounded-lg flex items-center justify-center text-white">
+                <img class="w-full h-full " src="https://cdn.dribbble.com/userupload/43351452/file/original-8c69a5bb303f36f41784d39423cf8b92.png?crop=0x0-906x680&format=webp&resize=400x300&vertical=center" alt="">
+            </div>
+            
+
+            <!-- Duplicate (for infinite effect) -->
+            <div class="w-64 h-40 bg-pink-400 rounded-lg flex items-center justify-center text-white">
+                <img class="w-full h-full " src="https://cdn.dribbble.com/userupload/20839746/file/original-47a9f747b505403b7f44bee8750aeaaf.png?crop=40x0-849x607&format=webp&resize=400x300&vertical=center" alt="">
+            </div>
+            <div class="w-64 h-40 bg-pink-400 rounded-lg flex items-center justify-center text-white">
+                <img class="w-full h-full " src="https://cdn.dribbble.com/userupload/24229832/file/original-b48d78319696954be6c77169981e3c30.png?format=webp&resize=400x300&vertical=center" alt="">
+            </div>
+            <div class="w-64 h-40 bg-pink-400 rounded-lg flex items-center justify-center text-white">
+                <img class="w-full h-full " src="https://cdn.dribbble.com/userupload/24788085/file/still-c5199561ba73b74732bcdbd56cccb61c.png?format=webp&resize=400x300&vertical=center" alt="">
+            </div>
+            <div class="w-64 h-40 bg-pink-400 rounded-lg flex items-center justify-center text-white">
+                <img class="w-full h-full " src="https://cdn.dribbble.com/userupload/41997058/file/original-cd5dd386c0ecbd22d55074fc96581ca3.jpg?format=webp&resize=400x300&vertical=center" alt="">
+            </div>
+            <div class="w-64 h-40 bg-pink-400 rounded-lg flex items-center justify-center text-white">
+                <img class="w-full h-full " src="https://cdn.dribbble.com/userupload/46565313/file/d741a8a068ef0da79573fb74cffb2e4d.png?format=webp&resize=400x300&vertical=center" alt="">
+            </div>
+            <div class="w-64 h-40 bg-pink-400 rounded-lg flex items-center justify-center text-white">
+                <img class="w-full h-full " src="https://cdn.dribbble.com/userupload/43351452/file/original-8c69a5bb303f36f41784d39423cf8b92.png?crop=0x0-906x680&format=webp&resize=400x300&vertical=center" alt="">
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
